@@ -17,3 +17,5 @@
         </tr>
     <?php endforeach; ?>    
 </table>
+
+<p>mise a jour ce projet est connecté à un repo github</p>
